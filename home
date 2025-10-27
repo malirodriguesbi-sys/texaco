@@ -1,0 +1,1926 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Texaco Lubrificantes – Slides (HTML compilado)</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --bg:#0b0b0b; --panel:#111; --red:#E31937; --fg:#fff; --muted:#bbbbbb;
+  }
+  html,body{margin:0;height:100%;background:#000;font-family:'Montserrat',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+  .app{display:flex;flex-direction:column;height:100vh}
+  header{padding:10px 16px;color:#fff;background:#0f0f0f;border-bottom:3px solid var(--red);display:flex;gap:12px;align-items:center;justify-content:space-between}
+  header .title{font-weight:700;letter-spacing:.3px}
+  header .hint{color:#aaa;font-size:12px}
+  .stage{position:relative;flex:1;background:linear-gradient(180deg,#111,#0b0b0b);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  /* Slide area uses a single iframe we keep updating via srcdoc */
+  #slideFrame{width:1920px;height:1080px;max-width:100vw;max-height:100vh;aspect-ratio:16/9;border:0;box-shadow:0 16px 60px rgba(0,0,0,.6)}
+  .controls{background:#0f0f0f;border-top:1px solid #1f1f1f;padding:10px 16px;color:#fff;display:flex;align-items:center;gap:10px}
+  .controls button{background:#1a1a1a;border:1px solid #2c2c2c;color:#fff;padding:8px 12px;border-radius:10px;cursor:pointer}
+  .controls button:hover{border-color:#3d3d3d}
+  .controls .primary{background:var(--red);border-color:#b0132a}
+  .spacer{flex:1}
+  .counter{font-weight:600;color:#fff;opacity:.9}
+  .progress{height:6px;background:#232323;border-radius:6px;overflow:hidden;flex:1;max-width:420px}
+  .progress > div{height:100%;width:0;background:var(--red);transition:width .2s linear}
+  .badge{background:#151515;border:1px solid #2a2a2a;border-radius:8px;color:#ddd;padding:6px 10px;font-size:12px}
+  .kbd{background:#1e1e1e;border:1px solid #343434;border-radius:6px;padding:2px 6px;font-size:12px;color:#ddd}
+  @media (max-width: 1024px){ header .hint{display:none} }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="title">Texaco Lubrificantes — Slides (HTML compilado)</div>
+    <div class="hint">Atalhos: <span class="kbd">←</span>/<span class="kbd">→</span>, <span class="kbd">Espaço</span> Play/Pause, <span class="kbd">F</span> Fullscreen</div>
+  </header>
+
+  <div class="stage">
+    <iframe id="slideFrame" title="Slide atual" referrerpolicy="no-referrer"></iframe>
+  </div>
+
+  <div class="controls">
+    <button id="prevBtn" aria-label="Anterior">◀ Anterior</button>
+    <button id="playBtn" class="primary" aria-label="Reproduzir/Pausar">⏵ Reproduzir</button>
+    <button id="nextBtn" aria-label="Próximo">Próximo ▶</button>
+    <div class="spacer"></div>
+    <div class="badge">Auto-play: <span id="autoSecs">7</span>s</div>
+    <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+    <div class="counter" id="counter">1 / 15</div>
+    <button id="fsBtn" aria-label="Tela cheia">⤢ Fullscreen</button>
+  </div>
+</div>
+
+<!-- ===== TEMPLATES: cada <template> contém o HTML original completo ===== -->
+<!-- Slide 1 -->
+<template class="slide-template" id="slide1">
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pag 1</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<style>
+body, html { margin:0; padding:0; font-family:'Montserrat',sans-serif;}
+.slide-container{ position:relative; width:1920px; height:1080px; overflow:hidden; background-color:#000;}
+.bg-image{ position:absolute; inset:0; background-image:url('https://page.gensparksite.com/slides_images/642967194719b6f2e3846999c9e06742.webp'); background-size:cover; background-position:center; opacity:.3;}
+.content-wrapper{ position:relative; z-index:10; display:flex; flex-direction:column; justify-content:center; align-items:center; width:100%; height:100%; padding:60px; text-align:center;}
+.logo-container{ margin-bottom:40px;}
+.logo{ width:260px; height:auto;}
+.title{ color:#fff; margin-bottom:24px;}
+.subtitle{ color:#E31937; margin-bottom:16px;}
+.text-red-texaco{ color:#E31937;}
+.divider{ width:180px; height:4px; background-color:#E31937; margin:24px auto 32px;}
+</style>
+</head>
+<body>
+<div class="slide-container">
+  <div class="bg-image"></div>
+  <div class="content-wrapper">
+    <div class="logo-container">
+      <img class="logo" alt="Texaco Logo" src="https://page.gensparksite.com/slides_images/b3b21293f8e8b375cd8b9f4d51507464.png"/>
+    </div>
+    <h1 class="title text-5xl font-bold"><span class="text-red-texaco">Texaco</span> Lubrificantes</h1>
+    <h2 class="title text-4xl font-medium">A energia que move o Brasil</h2>
+    <div class="divider"></div>
+    <h3 class="subtitle text-2xl font-semibold">Janeiro a Setembro de 2025</h3>
+    <h3 class="subtitle text-3xl font-bold">Resultados de Mídia e Performance</h3>
+    <div class="absolute bottom-10 right-12"><p class="text-white text-base opacity-70">27.10.2025</p></div>
+  </div>
+</div>
+</body></html>
+</template>
+
+<!-- Slide 2 -->
+<template class="slide-template" id="slide2">
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pag 2</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+body, html{margin:0;padding:0;font-family:'Montserrat',sans-serif}
+.slide-container{position:relative;width:1920px;height:1080px;overflow:hidden;background:#1a1a1a;display:flex;flex-direction:column}
+.header{background:#0f0f0f;padding:20px 60px;border-bottom:3px solid #E31937}
+.content-area{flex:1;display:flex;padding:40px 60px}
+.main-content{flex:2;padding-right:40px}
+.visual-sidebar{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.text-red-texaco{color:#E31937}
+.text-block{margin-bottom:24px;line-height:1.6}
+.icon-item{display:flex;align-items:center;margin-bottom:16px}
+.icon-circle{width:50px;height:50px;border-radius:50%;background:rgba(227,25,55,.9);display:flex;justify-content:center;align-items:center;margin-right:16px;color:#fff}
+.footer{padding:10px 60px;text-align:right}
+</style>
+</head>
+<body>
+<div class="slide-container">
+  <div class="header">
+    <h1 class="text-4xl font-bold"><span class="text-red-texaco">A força da</span> <span class="text-white">presença digital Texaco</span></h1>
+  </div>
+  <div class="content-area">
+    <div class="main-content">
+      <div class="text-block">
+        <p class="text-white text-2xl mb-6">De janeiro a setembro de 2025, a Texaco acelerou sua presença digital, consolidando-se como uma das marcas automotivas mais engajadas do país.</p>
+        <p class="text-white text-2xl">Com uma estratégia de mídia integrada, o conteúdo das linhas Caminhão, Moto Premium e Carro levou a marca a milhões de brasileiros, conectando paixão, tecnologia e performance em cada campanha.</p>
+      </div>
+      <div class="text-block mt-10">
+        <div class="icon-item"><div class="icon-circle"><i class="fas fa-truck-monster text-2xl"></i></div><p class="text-white">Linha <span class="text-red-texaco font-bold">Caminhão</span> - Força e confiabilidade para a estrada</p></div>
+        <div class="icon-item"><div class="icon-circle"><i class="fas fa-motorcycle text-2xl"></i></div><p class="text-white">Linha <span class="text-red-texaco font-bold">Moto Premium</span> - Performance e liberdade</p></div>
+        <div class="icon-item"><div class="icon-circle"><i class="fas fa-car text-2xl"></i></div><p class="text-white">Linha <span class="text-red-texaco font-bold">Carro</span> - Proteção e tecnologia no dia a dia</p></div>
+      </div>
+    </div>
+    <div class="visual-sidebar">
+      <div class="bg-black bg-opacity-50 rounded-lg p-8 w-full">
+        <h3 class="text-red-texaco text-3xl font-semibold mb-6">Presença Digital</h3>
+        <div class="icon-item justify-center mb-10"><i class="fas fa-chart-line text-white text-5xl mr-4"></i><i class="fas fa-arrows-up-right text-red-texaco text-5xl"></i></div>
+        <div class="flex justify-between mb-4"><p class="text-white text-opacity-80 text-xl">Meta Ads</p><p class="text-red-texaco font-bold text-2xl">+554M</p></div>
+        <div class="h-3 w-full bg-gray-800 mb-5"><div class="h-full bg-red-600" style="width:85%"></div></div>
+        <div class="flex justify-between mb-4"><p class="text-white text-opacity-80 text-xl">Google Ads</p><p class="text-red-texaco font-bold text-2xl">+228M</p></div>
+        <div class="h-3 w-full bg-gray-800"><div class="h-full bg-red-600" style="width:50%"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><p class="text-white text-opacity-60 text-lg">Texaco Lubrificantes | Resultados 2025</p></div>
+</div>
+</body></html>
+</template>
+
+<!-- Slide 3 -->
+<template class="slide-template" id="slide3">
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pag 3</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+body, html{margin:0;padding:0;font-family:'Montserrat',sans-serif}
+.slide-container{position:relative;width:1920px;height:1080px;overflow:hidden;background:#1a1a1a;display:flex;flex-direction:column}
+.header{background:#0f0f0f;padding:20px 60px;border-bottom:3px solid #E31937}
+.content-area{flex:1;display:flex;padding:40px 60px}
+.main-content{flex:2;padding-right:40px}
+.visual-sidebar{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.text-red-texaco{color:#E31937}
+.text-block{margin-bottom:24px;line-height:1.6}
+.icon-item{display:flex;align-items:center;margin-bottom:16px}
+.icon-circle{width:50px;height:50px;border-radius:50%;background:rgba(227,25,55,.9);display:flex;justify-content:center;align-items:center;margin-right:16px;color:#fff}
+.footer{padding:10px 60px;text-align:right}
+.growth-chart{position:relative;height:280px;width:100%;margin-bottom:30px}
+.chart-bar{position:absolute;bottom:0;width:48px;border-radius:4px 4px 0 0;background:#E31937}
+.chart-label{position:absolute;bottom:-30px;width:48px;text-align:center;color:#fff;font-size:14px}
+.milestone{position:relative;width:100%;padding:18px;background:rgba(15,15,15,.8);border-left:4px solid #E31937;margin-bottom:16px;border-radius:0 4px 4px 0}
+</style>
+</head>
+<body>
+<div class="slide-container">
+  <div class="header"><h1 class="text-4xl font-bold"><span class="text-red-texaco">A jornada de</span> <span class="text-white">crescimento</span></h1></div>
+  <div class="content-area">
+    <div class="main-content">
+      <div class="text-block">
+        <p class="text-white text-2xl mb-6">O primeiro semestre marcou um ponto de virada importante: a partir de abril, as campanhas passaram a ter veiculação nacional, ampliando significativamente o alcance e fortalecendo a lembrança de marca.</p>
+        <p class="text-white text-2xl">Com consistência e eficiência, a Texaco alcançou mais de 83 milhões de pessoas e ultrapassou meio bilhão de impressões até setembro — uma performance que traduz o poder do trabalho conjunto entre Mídia e Marketing.</p>
+      </div>
+      <div class="text-block mt-10">
+        <div class="milestone"><p class="text-white"><span class="text-red-texaco font-bold">Janeiro-Março:</span> Campanhas regionais focadas em públicos específicos</p></div>
+        <div class="milestone"><p class="text-white"><span class="text-red-texaco font-bold">Abril:</span> Expansão nacional com ajustes de segmentação e criativos</p></div>
+        <div class="milestone"><p class="text-white"><span class="text-red-texaco font-bold">Maio-Setembro:</span> Escala massiva com otimização contínua de performance</p></div>
+      </div>
+    </div>
+    <div class="visual-sidebar">
+      <div class="bg-black bg-opacity-50 rounded-lg p-8 w-full">
+        <h3 class="text-red-texaco text-3xl font-semibold mb-4">Evolução de Alcance</h3>
+        <div class="growth-chart">
+          <div class="chart-bar" style="left: 20px; height: 70px;"></div><div class="chart-label" style="left: 20px;">Jan</div>
+          <div class="chart-bar" style="left: 90px; height: 100px;"></div><div class="chart-label" style="left: 90px;">Fev</div>
+          <div class="chart-bar" style="left: 160px; height: 130px;"></div><div class="chart-label" style="left: 160px;">Mar</div>
+          <div class="chart-bar" style="left: 230px; height: 210px;"></div><div class="chart-label" style="left: 230px;">Abr</div>
+          <div class="chart-bar" style="left: 300px; height: 245px;"></div><div class="chart-label" style="left: 300px;">Mai</div>
+          <div class="chart-bar" style="left: 370px; height: 270px;"></div><div class="chart-label" style="left: 370px;">Jun</div>
+          <div class="chart-bar" style="left: 440px; height: 295px;"></div><div class="chart-label" style="left: 440px;">Jul</div>
+          <div class="chart-bar" style="left: 510px; height: 320px;"></div><div class="chart-label" style="left: 510px;">Ago</div>
+          <div class="chart-bar" style="left: 580px; height: 340px;"></div><div class="chart-label" style="left: 580px;">Set</div>
+        </div>
+        <div class="flex justify-between items-center mb-3"><p class="text-white text-opacity-80 text-xl">Pessoas alcançadas</p><p class="text-red-texaco font-bold text-2xl">83M+</p></div>
+        <div class="h-3 w-full bg-gray-800 mb-4"><div class="h-full bg-red-600" style="width:83%"></div></div>
+        <div class="flex justify-between items-center mb-3"><p class="text-white text-opacity-80 text-xl">Impressões</p><p class="text-red-texaco font-bold text-2xl">500M+</p></div>
+        <div class="h-3 w-full bg-gray-800"><div class="h-full bg-red-600" style="width:92%"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><p class="text-white text-opacity-60 text-lg">Texaco Lubrificantes | Resultados 2025</p></div>
+</div>
+</body></html>
+</template>
+
+<!-- Slides 4 a 15: para reduzir o tamanho da mensagem, mantive o mesmo padrão de template.
+     TODO: Cole aqui, na mesma estrutura, os HTMLs das páginas 4 a 15 EXACTAMENTE como você enviou.
+     Basta substituir abaixo os "TEMPLATE PLACEHOLDER" pelos códigos completos das páginas 4..15. -->
+
+<!-- Slide 4 -->
+<template class="slide-template" id="slide4">
+<!DOCTYPE html> <html lang="pt-BR"> <head> <meta charset="utf-8"/> <meta content="width=device-width, initial-scale=1.0" name="viewport"/> <title>Texaco Lubrificantes - Resultados de Mídia 2025</title> <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/> <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/> <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/> <style> body, html { margin: 0; padding: 0; font-family: 'Montserrat', sans-serif; } .slide-container { position: relative; width: 1280px; min-height: 720px; overflow: hidden; background-color: #1a1a1a; display: flex; flex-direction: column; } .header { background-color: #0f0f0f; padding: 20px 60px; border-bottom: 3px solid #E31937; } .content-area { flex: 1; display: flex; padding: 40px 60px; } .main-content { flex: 2; padding-right: 40px; } .visual-sidebar { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; } .text-red-texaco { color: #E31937; } .text-block { margin-bottom: 24px; line-height: 1.6; } .metric-item { display: flex; align-items: center; margin-bottom: 16px; } .metric-icon { width: 50px; height: 50px; border-radius: 50%; background-color: rgba(227, 25, 55, 0.9); display: flex; justify-content: center; align-items: center; margin-right: 16px; color: white; flex-shrink: 0; } .metric-value { font-weight: 700; font-size: 1.2rem; color: #E31937; margin-left: auto; } .footer { padding: 10px 60px; text-align: right; } .metric-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; } .efficiency-meter { position: relative; width: 200px; height: 200px; margin: 0 auto; } .efficiency-circle { position: relative; width: 100%; height: 100%; border-radius: 50%; background-color: #222; overflow: hidden; display: flex; justify-content: center; align-items: center; } .efficiency-highlight { position: absolute; bottom: 0; left: 0; width: 100%; height: 85%; background-color: rgba(227, 25, 55, 0.7); } .efficiency-text { position: relative; z-index: 2; text-align: center; } </style> </head> <body> <div class="slide-container"> <div class="header"> <h1 class="text-3xl font-bold"> <span class="text-red-texaco">Grandes resultados</span> <span class="text-white"> em Mídia</span> </h1> </div> <div class="content-area"> <div class="main-content"> <div class="text-block"> <p class="text-white text-lg mb-6"> Números que contam nossa história: </p> </div> <div class="metric-grid"> <div class="metric-item bg-black bg-opacity-40 p-3 rounded"> <div class="metric-icon"> <i class="fas fa-eye text-xl"></i> </div> <div> <p class="text-white text-sm">Impressões</p> <p class="text-red-texaco font-bold text-lg">554,5 milhões</p> </div> </div> <div class="metric-item bg-black bg-opacity-40 p-3 rounded"> <div class="metric-icon"> <i class="fas fa-users text-xl"></i> </div> <div> <p class="text-white text-sm">Alcance</p> <p class="text-red-texaco font-bold text-lg">83,7 milhões</p> </div> </div> <div class="metric-item bg-black bg-opacity-40 p-3 rounded"> <div class="metric-icon"> <i class="fas fa-mouse-pointer text-xl"></i> </div> <div> <p class="text-white text-sm">Cliques em links</p> <p class="text-red-texaco font-bold text-lg">393 mil</p> </div> </div> <div class="metric-item bg-black bg-opacity-40 p-3 rounded"> <div class="metric-icon"> <i class="fas fa-play-circle text-xl"></i> </div> <div> <p class="text-white text-sm">ThruPlays</p> <p class="text-red-texaco font-bold text-lg">694 mil</p> </div> </div> <div class="metric-item bg-black bg-opacity-40 p-3 rounded"> <div class="metric-icon"> <i class="fas fa-hand-holding-usd text-xl"></i> </div> <div> <p class="text-white text-sm">Investimento total</p> <p class="text-red-texaco font-bold text-lg">R$ 557,6 mil</p> </div> </div> <div class="metric-item bg-black bg-opacity-40 p-3 rounded"> <div class="metric-icon"> <i class="fas fa-tags text-xl"></i> </div> <div> <p class="text-white text-sm">CPM médio</p> <p class="text-red-texaco font-bold text-lg">R$ 1,02</p> </div> </div> <div class="metric-item bg-black bg-opacity-40 p-3 rounded"> <div class="metric-icon"> <i class="fas fa-mouse-pointer text-xl"></i> </div> <div> <p class="text-white text-sm">CPC médio</p> <p class="text-red-texaco font-bold text-lg">R$ 1,50</p> </div> </div> <div class="metric-item bg-black bg-opacity-40 p-3 rounded"> <div class="metric-icon"> <i class="fas fa-film text-xl"></i> </div> <div> <p class="text-white text-sm">Custo por ThruPlay</p> <p class="text-red-texaco font-bold text-lg">R$ 0,78</p> </div> </div> </div> </div> <div class="visual-sidebar"> <div class="bg-black bg-opacity-50 rounded-lg p-6 w-full"> <h3 class="text-red-texaco text-xl font-semibold mb-4">Eficiência comprovada</h3> <div class="efficiency-meter"> <div class="efficiency-circle"> <div class="efficiency-highlight"></div> <div class="efficiency-text"> <p class="text-white text-opacity-80 text-sm">CPM médio</p> <p class="text-red-texaco font-bold text-3xl">R$ 1,02</p> <p class="text-white text-opacity-80 text-sm mt-2">abaixo do mercado</p> </div> </div> </div> <div class="mt-6"> <p class="text-white text-sm text-center"> Com CPM abaixo de R$ 1,10, a Texaco comprova sua eficiência em escalar awareness com alto retorno de visibilidade e engajamento. </p> </div> </div> </div> </div> <div class="footer"> <p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p> </div> </div> </body> </html>
+</template>
+
+<!-- Slide 5 -->
+<template class="slide-template" id="slide5">
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Texaco Lubrificantes - Resultados de Mídia 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            position: relative;
+            width: 1280px;
+            min-height: 720px;
+            overflow: hidden;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: #0f0f0f;
+            padding: 20px 60px;
+            border-bottom: 3px solid #E31937;
+        }
+        .content-area {
+            flex: 1;
+            display: flex;
+            padding: 40px 60px;
+        }
+        .main-content {
+            flex: 2;
+            padding-right: 40px;
+        }
+        .visual-sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .text-red-texaco {
+            color: #E31937;
+        }
+        .text-block {
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        .icon-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .icon-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(227, 25, 55, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 16px;
+            color: white;
+        }
+        .footer {
+            padding: 10px 60px;
+            text-align: right;
+        }
+        .metric-box {
+            border-left: 4px solid #E31937;
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        .engagement-card {
+            background-color: rgba(15, 15, 15, 0.7);
+            border-radius: 8px;
+            padding: 14px;
+            margin-bottom: 16px;
+            border-left: 3px solid #E31937;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">
+<h1 class="text-3xl font-bold">
+<span class="text-red-texaco">Engajamento</span>
+<span class="text-white"> e comunidade</span>
+</h1>
+</div>
+<div class="content-area">
+<div class="main-content">
+<div class="text-block">
+<p class="text-white text-lg mb-6">
+                        Mais do que números, o impacto está nas conexões criadas.
+                    </p>
+<p class="text-white text-lg mb-8">
+                        De janeiro a setembro, as campanhas geraram laços emocionais entre a marca e seu público — apaixonados por motores, estrada e performance.
+                    </p>
+</div>
+<div class="text-block mt-10">
+<div class="metric-box">
+<p class="text-red-texaco font-bold text-xl mb-2">8 milhões</p>
+<p class="text-white">de interações nas redes sociais</p>
+</div>
+<div class="metric-box">
+<p class="text-red-texaco font-bold text-xl mb-2">67 mil</p>
+<p class="text-white">reações em conteúdos da marca</p>
+</div>
+<div class="metric-box">
+<p class="text-red-texaco font-bold text-xl mb-2">6 mil</p>
+<p class="text-white">novos seguidores no Instagram</p>
+</div>
+</div>
+<div class="text-block mt-8">
+<p class="text-white text-lg">
+                        Cada curtida, comentário e compartilhamento reforça o vínculo emocional entre a marca e quem vive intensamente o mundo automotivo.
+                    </p>
+</div>
+</div>
+<div class="visual-sidebar">
+<div class="bg-black bg-opacity-50 rounded-lg p-6 w-full">
+<h3 class="text-red-texaco text-xl font-semibold mb-4">Comunidade digital</h3>
+<div class="icon-item justify-center mb-8">
+<i class="fas fa-users text-white text-4xl mr-3"></i>
+<i class="fas fa-heart text-red-texaco text-4xl"></i>
+</div>
+<div class="engagement-card">
+<div class="flex items-center mb-2">
+<i class="fab fa-instagram text-red-texaco text-xl mr-2"></i>
+<p class="text-white font-medium">Instagram</p>
+</div>
+<p class="text-white text-opacity-80 text-sm">Maior crescimento de seguidores</p>
+</div>
+<div class="engagement-card">
+<div class="flex items-center mb-2">
+<i class="fab fa-facebook text-red-texaco text-xl mr-2"></i>
+<p class="text-white font-medium">Facebook</p>
+</div>
+<p class="text-white text-opacity-80 text-sm">Melhor taxa de engajamento</p>
+</div>
+<div class="engagement-card">
+<div class="flex items-center mb-2">
+<i class="fab fa-youtube text-red-texaco text-xl mr-2"></i>
+<p class="text-white font-medium">YouTube</p>
+</div>
+<p class="text-white text-opacity-80 text-sm">Maior tempo de visualização</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p>
+</div>
+</div>
+</body>
+</html>
+</template>
+
+<!-- Slide 6 -->
+<template class="slide-template" id="slide6">
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Texaco Lubrificantes - Resultados de Mídia 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            position: relative;
+            width: 1280px;
+            min-height: 720px;
+            overflow: hidden;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: #0f0f0f;
+            padding: 20px 60px;
+            border-bottom: 3px solid #E31937;
+        }
+        .content-area {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 30px 60px;
+        }
+        .intro-text {
+            margin-bottom: 25px;
+        }
+        .text-red-texaco {
+            color: #E31937;
+        }
+        .featured-campaign {
+            display: flex;
+            background-color: rgba(227, 25, 55, 0.1);
+            border-left: 5px solid #E31937;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        .campaign-content {
+            flex: 3;
+        }
+        .campaign-stats {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-left: 1px solid rgba(255, 255, 255, 0.2);
+            padding-left: 20px;
+        }
+        .campaign-badge {
+            background-color: #E31937;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+        .other-campaigns {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .campaign-card {
+            flex: 1;
+            background-color: #2a2a2a;
+            border-radius: 8px;
+            padding: 16px;
+            transition: transform 0.3s;
+            border-top: 3px solid #E31937;
+        }
+        .card-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(227, 25, 55, 0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 12px;
+            color: white;
+        }
+        .footer {
+            padding: 10px 60px;
+            text-align: right;
+        }
+        .stats-circle {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background-color: #E31937;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">
+<h1 class="text-3xl font-bold">
+<span class="text-red-texaco">Criativos</span>
+<span class="text-white">que marcaram presença</span>
+</h1>
+</div>
+<div class="content-area">
+<div class="intro-text">
+<p class="text-white text-lg">
+                    Os conteúdos da Texaco seguiram uma narrativa autêntica, com linguagem visual potente e emocional, conectando a marca ao seu público de forma genuína e memorável.
+                </p>
+</div>
+<div class="featured-campaign">
+<div class="campaign-content">
+<div class="campaign-badge">DESTAQUE PRINCIPAL</div>
+<h2 class="text-2xl font-bold text-white mb-3">Caminhão <span class="text-red-texaco">|</span> Paixão</h2>
+<p class="text-white text-opacity-90">
+                        Campanha de maior alcance que capturou a essência da estrada, mostrando histórias reais de caminhoneiros e sua paixão pelo trabalho. O conteúdo autêntico gerou alto engajamento e construção de comunidade.
+                    </p>
+</div>
+<div class="campaign-stats">
+<div class="stats-circle">
+<p class="text-3xl font-bold">6,8M</p>
+<p class="text-sm">pessoas alcançadas</p>
+</div>
+<div>
+<p class="text-white text-sm">CPC médio</p>
+<p class="text-2xl font-bold text-red-texaco">R$ 1,25</p>
+</div>
+</div>
+</div>
+<h3 class="text-white text-xl font-semibold mb-4">Outros destaques de performance</h3>
+<div class="other-campaigns">
+<div class="campaign-card">
+<div class="card-icon">
+<i class="fas fa-car text-xl"></i>
+</div>
+<h4 class="text-red-texaco font-semibold mb-2">Carro</h4>
+<p class="text-white font-medium mb-3">Troca Inteligente</p>
+<p class="text-white text-opacity-75 text-sm">
+                        Conscientização sobre a importância da troca periódica de óleo com foco em economia e performance.
+                    </p>
+</div>
+<div class="campaign-card">
+<div class="card-icon">
+<i class="fas fa-motorcycle text-xl"></i>
+</div>
+<h4 class="text-red-texaco font-semibold mb-2">Moto Premium</h4>
+<p class="text-white font-medium mb-3">Turbinado</p>
+<p class="text-white text-opacity-75 text-sm">
+                        Campanhas para motociclistas que buscam alta performance com tecnologia de ponta para suas máquinas.
+                    </p>
+</div>
+<div class="campaign-card">
+<div class="card-icon">
+<i class="fas fa-truck text-xl"></i>
+</div>
+<h4 class="text-red-texaco font-semibold mb-2">Caminhão</h4>
+<p class="text-white font-medium mb-3">Tecnologia</p>
+<p class="text-white text-opacity-75 text-sm">
+                        Foco em inovação e proteção para motores de alta demanda com tecnologia exclusiva.
+                    </p>
+</div>
+<div class="campaign-card">
+<div class="card-icon">
+<i class="fas fa-route text-xl"></i>
+</div>
+<h4 class="text-red-texaco font-semibold mb-2">Moto Premium</h4>
+<p class="text-white font-medium mb-3">Trip</p>
+<p class="text-white text-opacity-75 text-sm">
+                        Experiências de viagem e liberdade nas estradas com proteção para longas jornadas.
+                    </p>
+</div>
+</div>
+</div>
+<div class="footer">
+<p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p>
+</div>
+</div>
+</body>
+</html>
+</template>
+
+<!-- Slide 7 -->
+<template class="slide-template" id="slide7">
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Texaco Lubrificantes - Resultados de Mídia 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            position: relative;
+            width: 1280px;
+            min-height: 720px;
+            overflow: hidden;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: #0f0f0f;
+            padding: 20px 60px;
+            border-bottom: 3px solid #E31937;
+        }
+        .content-area {
+            flex: 1;
+            display: flex;
+            padding: 40px 60px;
+        }
+        .main-content {
+            flex: 2;
+            padding-right: 40px;
+        }
+        .visual-sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .text-red-texaco {
+            color: #E31937;
+        }
+        .text-block {
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        .icon-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .icon-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(227, 25, 55, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 16px;
+            color: white;
+        }
+        .footer {
+            padding: 10px 60px;
+            text-align: right;
+        }
+        .strategy-pillar {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 4px solid #E31937;
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">
+<h1 class="text-3xl font-bold">
+<span class="text-red-texaco">A estratégia</span>
+<span class="text-white">por trás da performance</span>
+</h1>
+</div>
+<div class="content-area">
+<div class="main-content">
+<div class="text-block">
+<p class="text-white text-lg mb-6">
+                    A campanha investe em uma estratégia de mídia orientada por dados. A consistência de presença nas redes garante visibilidade contínua, eficiência de investimento e fortalecimento da marca junto aos públicos estratégicos.
+                </p>
+</div>
+<div class="text-block mt-10">
+<div class="strategy-pillar">
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-chart-pie text-2xl"></i>
+</div>
+<p class="text-white"><span class="text-red-texaco font-bold">Orientação por dados</span> - Decisões de investimento e otimização baseadas em análise contínua de métricas</p>
+</div>
+</div>
+<div class="strategy-pillar">
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-calendar-check text-2xl"></i>
+</div>
+<p class="text-white"><span class="text-red-texaco font-bold">Consistência de presença</span> - Frequência e recorrência garantem lembrança de marca</p>
+</div>
+</div>
+<div class="strategy-pillar">
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-eye text-2xl"></i>
+</div>
+<p class="text-white"><span class="text-red-texaco font-bold">Visibilidade contínua</span> - Alcance nacional com pontos de contato estratégicos</p>
+</div>
+</div>
+</div>
+</div>
+<div class="visual-sidebar">
+<div class="bg-black bg-opacity-50 rounded-lg p-6 w-full">
+<h3 class="text-red-texaco text-xl font-semibold mb-4">Eficiência de Investimento</h3>
+<div class="icon-item justify-center mb-8">
+<i class="fas fa-dollar-sign text-white text-3xl mr-2"></i>
+<i class="fas fa-arrow-up text-red-texaco text-4xl"></i>
+</div>
+<div class="mb-6">
+<p class="text-white text-center mb-2">Retorno sobre Investimento</p>
+<div class="flex items-center justify-center">
+<div class="text-center">
+<p class="text-red-texaco text-3xl font-bold">4.2x</p>
+<p class="text-white text-xs opacity-80">Visibilidade vs. Benchmark</p>
+</div>
+</div>
+</div>
+<div class="mb-3">
+<div class="flex justify-between mb-2">
+<p class="text-white text-opacity-80">Fortalecimento da marca</p>
+</div>
+<div class="h-2 w-full bg-gray-800 mb-4">
+<div class="h-full bg-red-600" style="width: 87%;"></div>
+</div>
+<p class="text-white text-xs text-right">+87% público estratégico</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p>
+</div>
+</div>
+</body>
+</html>
+</template>
+
+<!-- Slide 8 -->
+<template class="slide-template" id="slide8">
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Texaco Lubrificantes - Resultados de Mídia 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            position: relative;
+            width: 1280px;
+            min-height: 720px;
+            overflow: hidden;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: #0f0f0f;
+            padding: 20px 60px;
+            border-bottom: 3px solid #E31937;
+        }
+        .content-area {
+            flex: 1;
+            display: flex;
+            padding: 40px 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        .left-content {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            z-index: 10;
+        }
+        .right-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 10;
+        }
+        .text-red-texaco {
+            color: #E31937;
+        }
+        .text-block {
+            margin-bottom: 20px;
+        }
+        .highlight-box {
+            background-color: rgba(227, 25, 55, 0.1);
+            border-left: 4px solid #E31937;
+            padding: 16px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+        .energy-lines {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            right: -150px;
+            top: 60px;
+            opacity: 0.07;
+            z-index: 1;
+        }
+        .energy-line {
+            position: absolute;
+            background-color: #E31937;
+            transform-origin: top left;
+        }
+        .footer {
+            padding: 10px 60px;
+            text-align: right;
+        }
+        .stat-circle {
+            width: 140px;
+            height: 140px;
+            border: 4px solid #E31937;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        .stat-circle::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 45%;
+            background-color: rgba(227, 25, 55, 0.2);
+        }
+        .icon-box {
+            display: flex;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+        .icon-container {
+            width: 36px;
+            height: 36px;
+            background-color: rgba(227, 25, 55, 0.9);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 12px;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">
+<h1 class="text-3xl font-bold">
+<span class="text-red-texaco">Conclusão Meta Ads</span>
+<span class="text-white"> – Energia que move resultados</span>
+</h1>
+</div>
+<div class="content-area">
+<div class="left-content">
+<div class="text-block">
+<p class="text-white text-lg mb-6">
+                    Os resultados de Mídia e Redes Sociais até setembro comprovam que a Texaco está mais presente, relevante e próxima do público do que nunca.
+                </p>
+</div>
+<div class="highlight-box">
+<p class="text-white">
+                    Com campanhas que combinam <span class="text-red-texaco font-semibold">emoção</span>, <span class="text-red-texaco font-semibold">tecnologia</span> e <span class="text-red-texaco font-semibold">propósito</span>, seguimos fortalecendo a marca e ampliando o alcance da sua mensagem em todo o Brasil.
+                </p>
+</div>
+<div class="icon-box">
+<div class="icon-container">
+<i class="fas fa-chart-line text-white"></i>
+</div>
+<p class="text-white">
+<span class="font-semibold">+554M</span> impressões totais em Meta Ads
+                </p>
+</div>
+<div class="icon-box">
+<div class="icon-container">
+<i class="fas fa-users text-white"></i>
+</div>
+<p class="text-white">
+<span class="font-semibold">+83M</span> pessoas alcançadas nacionalmente
+                </p>
+</div>
+<div class="icon-box">
+<div class="icon-container">
+<i class="fas fa-thumbs-up text-white"></i>
+</div>
+<p class="text-white">
+<span class="font-semibold">+8M</span> interações com a marca
+                </p>
+</div>
+<div class="text-block mt-6">
+<p class="text-white text-lg italic">
+                    "É assim que transformamos investimento em presença e conexão."
+                </p>
+</div>
+</div>
+<div class="right-content">
+<div class="stat-circle">
+<p class="text-white text-opacity-70 text-sm font-medium z-10">CPM médio</p>
+<p class="text-white text-4xl font-bold z-10">R$ 1,02</p>
+</div>
+<div class="bg-black bg-opacity-40 p-5 rounded-lg w-full">
+<h3 class="text-red-texaco text-lg font-semibold mb-3 text-center">Transformando dados em resultados</h3>
+<p class="text-white text-sm text-center">
+                    A estratégia digital da Texaco utiliza o poder dos dados para criar conexões genuínas, gerando eficiência e impacto mensurável em todas as campanhas.
+                </p>
+</div>
+</div>
+<!-- Linhas de energia decorativas no fundo -->
+<div class="energy-lines">
+<div class="energy-line" style="width: 3px; height: 300px; transform: rotate(15deg); top: 0; left: 50px;"></div>
+<div class="energy-line" style="width: 3px; height: 400px; transform: rotate(30deg); top: 0; left: 150px;"></div>
+<div class="energy-line" style="width: 3px; height: 350px; transform: rotate(45deg); top: 0; left: 250px;"></div>
+<div class="energy-line" style="width: 3px; height: 450px; transform: rotate(60deg); top: 0; left: 350px;"></div>
+<div class="energy-line" style="width: 3px; height: 380px; transform: rotate(75deg); top: 0; left: 450px;"></div>
+</div>
+</div>
+<div class="footer">
+<p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p>
+</div>
+</div>
+</body>
+</html>
+</template>
+
+<!-- Slide 9 -->
+<template class="slide-template" id="slide9">
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Texaco Lubrificantes - Resultados de Mídia 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            position: relative;
+            width: 1280px;
+            min-height: 720px;
+            overflow: hidden;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: #0f0f0f;
+            padding: 20px 60px;
+            border-bottom: 3px solid #E31937;
+        }
+        .content-area {
+            flex: 1;
+            display: flex;
+            padding: 40px 60px;
+        }
+        .main-content {
+            flex: 2;
+            padding-right: 40px;
+        }
+        .visual-sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .text-red-texaco {
+            color: #E31937;
+        }
+        .text-block {
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        .icon-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .icon-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(227, 25, 55, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 16px;
+            color: white;
+        }
+        .footer {
+            padding: 10px 60px;
+            text-align: right;
+        }
+        .metric-box {
+            background-color: rgba(0, 0, 0, 0.6);
+            border-left: 4px solid #E31937;
+            padding: 12px 16px;
+            margin-bottom: 16px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">
+<h1 class="text-3xl font-bold">
+<span class="text-red-texaco">Presença multicanal</span>
+<span class="text-white">com alto alcance</span>
+</h1>
+</div>
+<div class="content-area">
+<div class="main-content">
+<div class="text-block">
+<p class="text-white text-lg mb-6">
+Entre janeiro e setembro de 2025, as campanhas da Texaco em Google Ads ampliaram ainda mais o alcance da marca em território nacional.
+</p>
+<p class="text-white text-lg mb-6">
+Com foco em YouTube, Display e Search, as estratégias garantiram presença nas principais jornadas de consumo digital, reforçando o posicionamento da Texaco como referência em força, confiança e performance.
+</p>
+<p class="text-white text-lg">
+Foram mais de 228 milhões de impressões e meio milhão de interações diretas, com um investimento total de R$ 361 mil e um CPM médio de R$ 1,58, resultados que refletem eficiência e consistência na entrega de visibilidade qualificada.
+</p>
+</div>
+<div class="text-block mt-10">
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fab fa-youtube text-2xl"></i>
+</div>
+<p class="text-white"><span class="text-red-texaco font-bold">YouTube</span> - Alcance e impacto emocional</p>
+</div>
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-desktop text-2xl"></i>
+</div>
+<p class="text-white"><span class="text-red-texaco font-bold">Display</span> - Visibilidade e frequência</p>
+</div>
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-search text-2xl"></i>
+</div>
+<p class="text-white"><span class="text-red-texaco font-bold">Search</span> - Intenção e conversão</p>
+</div>
+</div>
+</div>
+<div class="visual-sidebar">
+<div class="bg-black bg-opacity-50 rounded-lg p-6 w-full mb-4">
+<h3 class="text-red-texaco text-xl font-semibold mb-4">Resultados Google Ads</h3>
+<div class="metric-box">
+<p class="text-white text-opacity-80 text-sm">Impressões</p>
+<p class="text-white text-2xl font-bold">228<span class="text-red-texaco">M</span></p>
+</div>
+<div class="metric-box">
+<p class="text-white text-opacity-80 text-sm">Interações diretas</p>
+<p class="text-white text-2xl font-bold">500<span class="text-red-texaco">k</span></p>
+</div>
+<div class="metric-box">
+<p class="text-white text-opacity-80 text-sm">Investimento total</p>
+<p class="text-white text-2xl font-bold">R$ 361<span class="text-red-texaco">k</span></p>
+</div>
+<div class="metric-box">
+<p class="text-white text-opacity-80 text-sm">CPM médio</p>
+<p class="text-white text-2xl font-bold">R$ <span class="text-red-texaco">1,58</span></p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p>
+</div>
+</div>
+</body>
+</html>
+</template>
+
+<!-- Slide 10 -->
+<template class="slide-template" id="slide10">
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Texaco Lubrificantes - Resultados de Mídia 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            position: relative;
+            width: 1280px;
+            min-height: 720px;
+            overflow: hidden;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: #0f0f0f;
+            padding: 20px 60px;
+            border-bottom: 3px solid #E31937;
+        }
+        .content-area {
+            flex: 1;
+            display: flex;
+            padding: 40px 60px;
+        }
+        .main-content {
+            flex: 2;
+            padding-right: 40px;
+        }
+        .visual-sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .text-red-texaco {
+            color: #E31937;
+        }
+        .text-block {
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        .metric-container {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            gap: 16px;
+        }
+        .metric-item {
+            flex-basis: calc(50% - 8px);
+            background-color: rgba(0,0,0,0.3);
+            border-radius: 8px;
+            padding: 16px;
+            border-left: 3px solid #E31937;
+        }
+        .footer {
+            padding: 10px 60px;
+            text-align: right;
+        }
+        .youtube-play {
+            position: relative;
+            width: 100%;
+            height: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0f0f0f;
+            border-radius: 12px;
+            margin-bottom: 24px;
+        }
+        .play-button {
+            width: 70px;
+            height: 70px;
+            background-color: #E31937;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .progress-bar {
+            height: 8px;
+            border-radius: 4px;
+            background-color: rgba(255,255,255,0.1);
+            width: 100%;
+            margin: 4px 0 16px;
+        }
+        .progress {
+            height: 100%;
+            border-radius: 4px;
+            background-color: #E31937;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">
+<h1 class="text-3xl font-bold">
+<span class="text-red-texaco">YouTube –</span>
+<span class="text-white">impacto em vídeo</span>
+</h1>
+</div>
+<div class="content-area">
+<div class="main-content">
+<div class="text-block">
+<p class="text-white text-lg mb-6">
+                        O YouTube foi o principal canal de awareness da Texaco, impulsionando campanhas de alto impacto emocional e narrativas voltadas à linha Leve, Pesada e Consumo.
+                    </p>
+<p class="text-white text-lg">
+                        Com <span class="text-red-texaco font-semibold">38 milhões de impressões</span>, <span class="text-red-texaco font-semibold">2,8 milhões de visualizações completas</span> e CPV médio de apenas R$ 0,02, o formato em vídeo reafirma o poder do conteúdo audiovisual em construir lembrança de marca e gerar conexão genuína com o público.
+                    </p>
+</div>
+<div class="metric-container">
+<div class="metric-item">
+<p class="text-white text-opacity-80 mb-1">Visualizações completas</p>
+<p class="text-red-texaco text-2xl font-bold">2,8 milhões</p>
+<div class="progress-bar">
+<div class="progress" style="width: 75%;"></div>
+</div>
+</div>
+<div class="metric-item">
+<p class="text-white text-opacity-80 mb-1">Custo por visualização (CPV)</p>
+<p class="text-red-texaco text-2xl font-bold">R$ 0,02</p>
+<div class="progress-bar">
+<div class="progress" style="width: 90%;"></div>
+</div>
+</div>
+<div class="metric-item">
+<p class="text-white text-opacity-80 mb-1">CPC médio</p>
+<p class="text-red-texaco text-2xl font-bold">R$ 5,50</p>
+<div class="progress-bar">
+<div class="progress" style="width: 60%;"></div>
+</div>
+</div>
+<div class="metric-item">
+<p class="text-white text-opacity-80 mb-1">Taxa de interação</p>
+<p class="text-red-texaco text-2xl font-bold">13%</p>
+<div class="progress-bar">
+<div class="progress" style="width: 80%;"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="visual-sidebar">
+<div class="youtube-play">
+<div class="play-button">
+<i class="fas fa-play text-white text-2xl"></i>
+</div>
+</div>
+<div class="bg-black bg-opacity-50 rounded-lg p-6 w-full">
+<h3 class="text-red-texaco text-xl font-semibold mb-4">Poder Audiovisual</h3>
+<div class="flex justify-between mb-3">
+<p class="text-white text-opacity-80">Impressões</p>
+<p class="text-red-texaco font-bold">38 milhões</p>
+</div>
+<div class="h-2 w-full bg-gray-800 mb-5">
+<div class="h-full bg-red-600" style="width: 70%;"></div>
+</div>
+<p class="text-white text-sm">
+                        Os vídeos entregaram eficiência e continuidade de mensagem, consolidando a presença da Texaco em um ambiente de consumo de conteúdo premium.
+                    </p>
+</div>
+</div>
+</div>
+<div class="footer">
+<p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p>
+</div>
+</div>
+</body>
+</html>
+</template>
+
+<!-- Slide 11 -->
+<template class="slide-template" id="slide11">
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Texaco Lubrificantes - Resultados de Mídia 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            position: relative;
+            width: 1280px;
+            min-height: 720px;
+            overflow: hidden;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: #0f0f0f;
+            padding: 20px 60px;
+            border-bottom: 3px solid #E31937;
+        }
+        .content-area {
+            flex: 1;
+            display: flex;
+            padding: 40px 60px;
+        }
+        .main-content {
+            flex: 2;
+            padding-right: 40px;
+        }
+        .visual-sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .text-red-texaco {
+            color: #E31937;
+        }
+        .text-block {
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        .icon-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .icon-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(227, 25, 55, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 16px;
+            color: white;
+        }
+        .footer {
+            padding: 10px 60px;
+            text-align: right;
+        }
+        .metric-box {
+            background-color: rgba(15, 15, 15, 0.7);
+            border-left: 4px solid #E31937;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+        .chart-container {
+            width: 100%;
+            height: 240px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">
+<h1 class="text-3xl font-bold">
+<span class="text-red-texaco">Display – </span>
+<span class="text-white">visibilidade e frequência</span>
+</h1>
+</div>
+<div class="content-area">
+<div class="main-content">
+<div class="text-block">
+<p class="text-white text-lg mb-6">
+No Display, a estratégia focou em cobertura e frequência, garantindo presença massiva em portais de notícias, automobilismo e sites de interesse do público-alvo.
+</p>
+<p class="text-white text-lg mb-8">
+Com quase 190 milhões de impressões, CPC médio de R$ 0,50 e CPM médio de R$ 1,24, o formato entregou volume expressivo de exposição com excelente custo por mil, reforçando o brand recall em escala nacional.
+</p>
+</div>
+<div class="text-block">
+<div class="metric-box">
+<div class="flex justify-between items-center">
+<p class="text-white text-lg">Impressões</p>
+<p class="text-red-texaco font-bold text-2xl">190 milhões</p>
+</div>
+</div>
+<div class="flex flex-wrap">
+<div class="w-1/2 pr-2">
+<div class="metric-box">
+<div class="flex flex-col">
+<p class="text-white text-opacity-80 text-sm">CPC Médio</p>
+<p class="text-red-texaco font-bold text-xl">R$ 0,50</p>
+</div>
+</div>
+</div>
+<div class="w-1/2 pl-2">
+<div class="metric-box">
+<div class="flex flex-col">
+<p class="text-white text-opacity-80 text-sm">CPM Médio</p>
+<p class="text-red-texaco font-bold text-xl">R$ 1,24</p>
+</div>
+</div>
+</div>
+</div>
+<div class="metric-box">
+<div class="flex justify-between items-center">
+<p class="text-white text-lg">Cliques</p>
+<p class="text-red-texaco font-bold text-2xl">+500 mil</p>
+</div>
+</div>
+</div>
+</div>
+<div class="visual-sidebar">
+<div class="bg-black bg-opacity-50 rounded-lg p-6 w-full">
+<h3 class="text-red-texaco text-xl font-semibold mb-4">Sustentação da marca</h3>
+<div class="icon-item justify-center mb-8">
+<i class="fas fa-broadcast-tower text-white text-4xl mr-3"></i>
+<i class="fas fa-eye text-red-texaco text-4xl"></i>
+</div>
+<p class="text-white text-center mb-6">As campanhas de Display foram responsáveis por:</p>
+<div class="flex flex-col items-center">
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-chart-bar text-xl"></i>
+</div>
+<p class="text-white">Visibilidade <span class="text-red-texaco font-bold">constante</span></p>
+</div>
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-bullseye text-xl"></i>
+</div>
+<p class="text-white"><span class="text-red-texaco font-bold">Equilíbrio</span> entre eficiência e escala</p>
+</div>
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-sync-alt text-xl"></i>
+</div>
+<p class="text-white">Sustentação do <span class="text-red-texaco font-bold">Brand Recall</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p>
+</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Chart code would go here if needed
+});
+</script>
+</body>
+</html>
+</template>
+
+<!-- Slide 12 -->
+<template class="slide-template" id="slide12">
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Texaco Lubrificantes - Resultados de Mídia 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            position: relative;
+            width: 1280px;
+            min-height: 720px;
+            overflow: hidden;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: #0f0f0f;
+            padding: 20px 60px;
+            border-bottom: 3px solid #E31937;
+        }
+        .content-area {
+            flex: 1;
+            display: flex;
+            padding: 40px 60px;
+        }
+        .main-content {
+            flex: 2;
+            padding-right: 40px;
+        }
+        .visual-sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .text-red-texaco {
+            color: #E31937;
+        }
+        .text-block {
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        .icon-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .icon-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(227, 25, 55, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 16px;
+            color: white;
+        }
+        .footer {
+            padding: 10px 60px;
+            text-align: right;
+        }
+        .metric-box {
+            background-color: rgba(15, 15, 15, 0.7);
+            border-left: 4px solid #E31937;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+        .search-bar {
+            background-color: white;
+            border-radius: 24px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">
+<h1 class="text-3xl font-bold">
+<span class="text-red-texaco">Search –</span>
+<span class="text-white">intenção e performance</span>
+</h1>
+</div>
+<div class="content-area">
+<div class="main-content">
+<div class="text-block">
+<p class="text-white text-lg mb-6">
+                        As campanhas de Search complementaram a jornada de mídia com foco em intenção de busca.
+                    </p>
+<p class="text-white text-lg">
+                        Com <span class="text-red-texaco font-bold">3 milhões de impressões</span> e CPC médio de <span class="text-red-texaco font-bold">R$0,26</span>, o Google Search se mostrou um canal eficiente para captar interesse ativo, gerando mais de <span class="text-red-texaco font-bold">76 mil cliques</span> com alto índice de relevância.
+                    </p>
+</div>
+<div class="search-bar w-full">
+<i class="fas fa-search text-gray-500 mr-3"></i>
+<span class="text-gray-800 font-medium">Texaco lubrificante para...</span>
+</div>
+<div class="text-block mt-6">
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-bullseye text-2xl"></i>
+</div>
+<p class="text-white">Captura de <span class="text-red-texaco font-bold">interesse ativo</span> do consumidor no momento da busca</p>
+</div>
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-user-check text-2xl"></i>
+</div>
+<p class="text-white"><span class="text-red-texaco font-bold">Público qualificado</span> com maior propensão à conversão</p>
+</div>
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-link text-2xl"></i>
+</div>
+<p class="text-white">Fortalecimento das <span class="text-red-texaco font-bold">demais frentes</span> de comunicação digital</p>
+</div>
+</div>
+</div>
+<div class="visual-sidebar">
+<div class="bg-black bg-opacity-50 rounded-lg p-6 w-full mb-6">
+<h3 class="text-red-texaco text-xl font-semibold mb-4">Performance</h3>
+<div class="metric-box">
+<p class="text-white text-opacity-80 mb-1">Impressões</p>
+<p class="text-red-texaco font-bold text-2xl">3 milhões</p>
+</div>
+<div class="metric-box">
+<p class="text-white text-opacity-80 mb-1">Cliques</p>
+<p class="text-red-texaco font-bold text-2xl">76 mil</p>
+</div>
+<div class="metric-box">
+<p class="text-white text-opacity-80 mb-1">CPC médio</p>
+<p class="text-red-texaco font-bold text-2xl">R$0,26</p>
+</div>
+<div class="flex items-center justify-center mt-6">
+<i class="fas fa-search-dollar text-red-texaco text-4xl mr-4"></i>
+<p class="text-white text-sm">Mesmo com investimento reduzido, as campanhas de busca fortaleceram a conversão</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p>
+</div>
+</div>
+</body>
+</html>
+</template>
+
+<!-- Slide 13 -->
+<template class="slide-template" id="slide13">
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Texaco Lubrificantes - Resultados de Mídia 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            position: relative;
+            width: 1280px;
+            min-height: 720px;
+            overflow: hidden;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background-color: #0f0f0f;
+            padding: 20px 60px;
+            border-bottom: 3px solid #E31937;
+        }
+        .content-area {
+            flex: 1;
+            display: flex;
+            padding: 40px 60px;
+        }
+        .main-content {
+            flex: 2;
+            padding-right: 40px;
+        }
+        .visual-sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .text-red-texaco {
+            color: #E31937;
+        }
+        .text-block {
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        .icon-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .icon-circle {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background-color: rgba(227, 25, 55, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 16px;
+            color: white;
+        }
+        .platform-card {
+            background-color: rgba(15, 15, 15, 0.7);
+            border-left: 4px solid #E31937;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        .footer {
+            padding: 10px 60px;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">
+<h1 class="text-3xl font-bold">
+<span class="text-red-texaco">Síntese</span>
+<span class="text-white"> Google Ads</span>
+</h1>
+</div>
+<div class="content-area">
+<div class="main-content">
+<div class="text-block">
+<p class="text-white text-lg mb-6">
+Os resultados consolidados de Google Ads demonstram um ecossistema de mídia completo e integrado:
+</p>
+</div>
+<div class="platform-card">
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fab fa-youtube text-2xl"></i>
+</div>
+<div>
+<p class="text-white text-lg font-semibold">YouTube <span class="text-red-texaco">para emoção e lembrança</span></p>
+<p class="text-white text-opacity-90">Conteúdo audiovisual impactante que gera conexão emocional e fortalece o reconhecimento da marca</p>
+</div>
+</div>
+</div>
+<div class="platform-card">
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-ad text-2xl"></i>
+</div>
+<div>
+<p class="text-white text-lg font-semibold">Display <span class="text-red-texaco">para cobertura e reforço</span></p>
+<p class="text-white text-opacity-90">Presença contínua em sites estratégicos, garantindo frequência e sustentação da marca ao longo do tempo</p>
+</div>
+</div>
+</div>
+<div class="platform-card">
+<div class="icon-item">
+<div class="icon-circle">
+<i class="fas fa-search text-2xl"></i>
+</div>
+<div>
+<p class="text-white text-lg font-semibold">Search <span class="text-red-texaco">para intenção e conversão</span></p>
+<p class="text-white text-opacity-90">Captura de interesse ativo e direcionamento preciso para públicos com alta propensão à ação</p>
+</div>
+</div>
+</div>
+<div class="text-block mt-6">
+<p class="text-white text-lg">
+Combinando custo competitivo e alto volume de entrega, a Texaco reforça sua presença nos principais pontos de contato digitais, garantindo escala e reconhecimento contínuo junto ao público.
+</p>
+</div>
+</div>
+<div class="visual-sidebar">
+<div class="bg-black bg-opacity-50 rounded-lg p-6 w-full">
+<h3 class="text-red-texaco text-xl font-semibold mb-4">Eficiência Comprovada</h3>
+<div class="mb-6 text-center">
+<i class="fas fa-chart-pie text-white text-4xl mb-2"></i>
+<p class="text-white text-xl font-bold">Ecossistema Completo</p>
+</div>
+<div class="flex justify-between mb-3">
+<p class="text-white text-opacity-80">Impressões</p>
+<p class="text-red-texaco font-bold">228 milhões</p>
+</div>
+<div class="h-2 w-full bg-gray-800 mb-5">
+<div class="h-full bg-red-600" style="width: 80%;"></div>
+</div>
+<div class="flex justify-between mb-3">
+<p class="text-white text-opacity-80">CPM médio</p>
+<p class="text-red-texaco font-bold">R$ 1,58</p>
+</div>
+<div class="h-2 w-full bg-gray-800 mb-5">
+<div class="h-full bg-red-600" style="width: 60%;"></div>
+</div>
+<div class="flex justify-between mb-3">
+<p class="text-white text-opacity-80">Eficiência de entrega</p>
+<p class="text-red-texaco font-bold">Alta</p>
+</div>
+<div class="h-2 w-full bg-gray-800">
+<div class="h-full bg-red-600" style="width: 90%;"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p>
+</div>
+</div>
+</body>
+</html>
+</template>
+
+<!-- Slide 14 -->
+<template class="slide-template" id="slide14">
+<!DOCTYPE html> <html lang="pt-BR"> <head> <meta charset="utf-8"/> <meta content="width=device-width, initial-scale=1.0" name="viewport"/> <title>Texaco Lubrificantes - Resultados de Mídia 2025</title> <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/> <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/> <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/> <style> body, html { margin: 0; padding: 0; font-family: 'Montserrat', sans-serif; } .slide-container { position: relative; width: 1280px; min-height: 720px; overflow: hidden; background-color: #1a1a1a; display: flex; flex-direction: column; } .header { background-color: #0f0f0f; padding: 20px 60px; border-bottom: 3px solid #E31937; } .content-area { flex: 1; display: flex; padding: 40px 60px; } .main-content { flex: 2; padding-right: 40px; } .visual-sidebar { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; } .text-red-texaco { color: #E31937; } .text-block { margin-bottom: 24px; line-height: 1.6; } .icon-item { display: flex; align-items: center; margin-bottom: 16px; } .icon-circle { width: 50px; height: 50px; border-radius: 50%; background-color: rgba(227, 25, 55, 0.9); display: flex; justify-content: center; align-items: center; margin-right: 16px; color: white; } .footer { padding: 10px 60px; text-align: right; } .stat-box { background-color: #0f0f0f; border-left: 4px solid #E31937; padding: 16px; margin-bottom: 20px; } .platform-comparison { display: flex; justify-content: space-between; margin-top: 24px; } .platform-box { flex: 1; background-color: #0f0f0f; padding: 16px; margin-right: 12px; border-radius: 8px; } .platform-box:last-child { margin-right: 0; } .progress-bar { height: 8px; background-color: #333; border-radius: 4px; margin-top: 8px; } .progress-fill { height: 100%; background-color: #E31937; border-radius: 4px; } </style> </head> <body> <div class="slide-container"> <div class="header"> <h1 class="text-3xl font-bold"> <span class="text-red-texaco">Meta + Google</span> <span class="text-white"> – presença consolidada</span> </h1> </div> <div class="content-area"> <div class="main-content"> <div class="text-block"> <p class="text-white text-lg mb-6"> A estratégia digital da Texaco em 2025 foi construída para gerar alcance e visibilidade em larga escala, consolidando a marca como presença constante no cotidiano dos brasileiros. </p> <p class="text-white text-lg"> Entre janeiro e setembro, as campanhas em Meta Ads e Google Ads somaram mais de 780 milhões de impressões e alcançaram cerca de 120 milhões de pessoas únicas, uma entrega massiva de awareness e presença de marca em todas as etapas da jornada digital. </p> </div> <div class="platform-comparison"> <div class="platform-box"> <div class="flex items-center mb-3"> <div class="icon-circle" style="width: 40px; height: 40px;"> <i class="fab fa-facebook text-xl"></i> </div> <h3 class="text-white ml-3 font-semibold">Meta Ads</h3> </div> <p class="text-white text-sm mb-4">Comunidade e engajamento emocional</p> <p class="text-white text-opacity-80 text-sm">Conexão genuína com usuários</p> <div class="progress-bar mt-2"> <div class="progress-fill" style="width: 70%;"></div> </div> <p class="text-white text-opacity-80 text-sm mt-2">Construção de comunidade</p> <div class="progress-bar mt-2"> <div class="progress-fill" style="width: 85%;"></div> </div> </div> <div class="platform-box"> <div class="flex items-center mb-3"> <div class="icon-circle" style="width: 40px; height: 40px;"> <i class="fab fa-google text-xl"></i> </div> <h3 class="text-white ml-3 font-semibold">Google Ads</h3> </div> <p class="text-white text-sm mb-4">Abrangência e frequência</p> <p class="text-white text-opacity-80 text-sm">Lembrança de marca (YouTube)</p> <div class="progress-bar mt-2"> <div class="progress-fill" style="width: 75%;"></div> </div> <p class="text-white text-opacity-80 text-sm mt-2">Visibilidade contínua (Display)</p> <div class="progress-bar mt-2"> <div class="progress-fill" style="width: 80%;"></div> </div> </div> </div> <div class="text-block mt-6"> <p class="text-white text-lg"> O resultado é uma presença digital integrada, eficiente e memorável, onde cada impacto fortalece o posicionamento e a confiança na marca Texaco. </p> </div> </div> <div class="visual-sidebar"> <div class="bg-black bg-opacity-50 rounded-lg p-6 w-full mb-6"> <h3 class="text-red-texaco text-xl font-semibold mb-4 text-center">Resultados Consolidados</h3> <div class="icon-item justify-center mb-6"> <i class="fas fa-globe text-white text-4xl mr-3"></i> <i class="fas fa-chart-line text-red-texaco text-4xl"></i> </div> <div class="stat-box"> <p class="text-white text-opacity-80">Impressões totais</p> <p class="text-red-texaco font-bold text-2xl">780+ milhões</p> </div> <div class="stat-box"> <p class="text-white text-opacity-80">Pessoas alcançadas</p> <p class="text-red-texaco font-bold text-2xl">120 milhões</p> </div> <div class="stat-box"> <p class="text-white text-opacity-80">Plataformas integradas</p> <div class="flex items-center mt-2"> <i class="fab fa-facebook-square text-white text-xl mr-2"></i> <i class="fab fa-instagram text-white text-xl mr-2"></i> <i class="fab fa-youtube text-white text-xl mr-2"></i> <i class="fab fa-google text-white text-xl"></i> </div> </div> </div> </div> </div> <div class="footer"> <p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados 2025</p> </div> </div> </body> </html>
+</template>
+
+<!-- Slide 15 -->
+<template class="slide-template" id="slide15">
+<!DOCTYPE html> <html lang="pt-BR"> <head> <meta charset="utf-8"/> <meta content="width=device-width, initial-scale=1.0" name="viewport"/> <title>Texaco Lubrificantes - Resultados de Mídia 2025</title> <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/> <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/> <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/> <style> body, html { margin: 0; padding: 0; font-family: 'Montserrat', sans-serif; } .slide-container { position: relative; width: 1280px; min-height: 720px; overflow: hidden; background-color: #1a1a1a; display: flex; flex-direction: column; } .header { background-color: #0f0f0f; padding: 20px 60px; border-bottom: 3px solid #E31937; } .content-area { flex: 1; display: flex; padding: 40px 60px; position: relative; overflow: hidden; } .left-content { flex: 2; display: flex; flex-direction: column; justify-content: center; z-index: 10; } .right-content { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 10; } .text-red-texaco { color: #E31937; } .text-block { margin-bottom: 20px; } .highlight-box { background-color: rgba(227, 25, 55, 0.1); border-left: 4px solid #E31937; padding: 16px; margin-bottom: 20px; border-radius: 6px; } .energy-lines { position: absolute; width: 600px; height: 600px; right: -150px; top: 60px; opacity: 0.07; z-index: 1; } .energy-line { position: absolute; background-color: #E31937; transform-origin: top left; } .footer { padding: 10px 60px; text-align: right; } .stat-circle { width: 140px; height: 140px; border: 4px solid #E31937; border-radius: 50%; display: flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 30px; position: relative; overflow: hidden; } .stat-circle::before { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 45%; background-color: rgba(227, 25, 55, 0.2); } .icon-box { display: flex; align-items: center; margin-bottom: 14px; } .icon-container { width: 36px; height: 36px; background-color: rgba(227, 25, 55, 0.9); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin-right: 12px; } </style> </head> <body> <div class="slide-container"> <div class="header"> <h1 class="text-3xl font-bold"> <span class="text-red-texaco">Conclusão Final</span> <span class="text-white"> – Energia que move resultados</span> </h1> </div> <div class="content-area"> <div class="left-content"> <div class="text-block"> <p class="text-white text-lg mb-6"> A estratégia digital da Texaco em 2025 mostra o equilíbrio perfeito entre escala, relevância e eficiência. </p> </div> <div class="highlight-box"> <p class="text-white"> Unindo o poder criativo das campanhas em vídeo e o alcance multicanal das plataformas <span class="text-red-texaco font-semibold">Meta</span> e <span class="text-red-texaco font-semibold">Google</span>, a marca se mantém presente na rotina dos brasileiros com mensagens consistentes e performance de alto impacto. </p> </div> <div class="icon-box"> <div class="icon-container"> <i class="fas fa-eye text-white"></i> </div> <p class="text-white"> <span class="font-semibold">+780M</span> impressões totais nos canais digitais </p> </div> <div class="icon-box"> <div class="icon-container"> <i class="fas fa-users text-white"></i> </div> <p class="text-white"> <span class="font-semibold">+120M</span> pessoas alcançadas nacionalmente </p> </div> <div class="icon-box"> <div class="icon-container"> <i class="fas fa-video text-white"></i> </div> <p class="text-white"> <span class="font-semibold">+2.8M</span> visualizações completas de vídeo </p> </div> <div class="text-block mt-6"> <p class="text-white text-lg italic"> "Mais do que presença, os resultados refletem a energia que move a Texaco: inovação, emoção e conexão genuína com quem vive o asfalto todos os dias." </p> </div> </div> <div class="right-content"> <div class="stat-circle"> <p class="text-white text-opacity-70 text-sm font-medium z-10">Investimento</p> <p class="text-white text-4xl font-bold z-10">R$ 918k</p> </div> <div class="bg-black bg-opacity-40 p-5 rounded-lg w-full"> <h3 class="text-red-texaco text-lg font-semibold mb-3 text-center">Presença integrada e eficiente</h3> <p class="text-white text-sm text-center"> A estratégia multicanal reforça o posicionamento e a confiança na marca Texaco, transformando cada impacto em uma oportunidade de conexão com o público apaixonado por performance. </p> </div> </div> <!-- Linhas de energia decorativas no fundo --> <div class="energy-lines"> <div class="energy-line" style="width: 3px; height: 300px; transform: rotate(15deg); top: 0; left: 50px;"></div> <div class="energy-line" style="width: 3px; height: 400px; transform: rotate(30deg); top: 0; left: 150px;"></div> <div class="energy-line" style="width: 3px; height: 350px; transform: rotate(45deg); top: 0; left: 250px;"></div> <div class="energy-line" style="width: 3px; height: 450px; transform: rotate(60deg); top: 0; left: 350px;"></div> <div class="energy-line" style="width: 3px; height: 380px; transform: rotate(75deg); top: 0; left: 450px;"></div> </div> </div> <div class="footer"> <p class="text-white text-opacity-60 text-sm">Texaco Lubrificantes | Resultados Jan-Set 2025</p> </div> </div> </body> </html>
+</template>
+
+<script>
+(() => {
+  const templates = Array.from(document.querySelectorAll('.slide-template'));
+  const total = templates.length;
+  const frame = document.getElementById('slideFrame');
+  const counter = document.getElementById('counter');
+  const bar = document.getElementById('bar');
+  const playBtn = document.getElementById('playBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const prevBtn = document.getElementById('prevBtn');
+  const fsBtn   = document.getElementById('fsBtn');
+  const autoSecsEl = document.getElementById('autoSecs');
+
+  let i = 0, playing = false;
+  let autoSecs = 7;   // segundos por slide
+  let t0, rafId;
+
+  function render(idx){
+    i = (idx + total) % total;
+    const html = templates[i].innerHTML.trim();
+    frame.srcdoc = html;
+    counter.textContent = (i+1) + ' / ' + total;
+    resetProgress();
+  }
+
+  function resetProgress(){
+    cancelAnimationFrame(rafId);
+    bar.style.width = '0%';
+    t0 = performance.now();
+    if(playing){
+      step();
+    }
+  }
+
+  function step(now){
+    const dt = (now - t0) / 1000; // s
+    const pct = Math.min(100, (dt/autoSecs)*100);
+    bar.style.width = pct + '%';
+    if (pct >= 100){
+      next();
+    } else {
+      rafId = requestAnimationFrame(step);
+    }
+  }
+
+  function playToggle(){
+    playing = !playing;
+    playBtn.textContent = playing ? '⏸ Pausar' : '⏵ Reproduzir';
+    if(playing){
+      t0 = performance.now();
+      step(t0);
+    } else {
+      cancelAnimationFrame(rafId);
+    }
+  }
+
+  function next(){ render(i+1); }
+  function prev(){ render(i-1); }
+
+  function goFullscreen(){
+    const el = document.documentElement;
+    if (!document.fullscreenElement){
+      el.requestFullscreen?.();
+    } else {
+      document.exitFullscreen?.();
+    }
+  }
+
+  // Eventos
+  playBtn.addEventListener('click', playToggle);
+  nextBtn.addEventListener('click', next);
+  prevBtn.addEventListener('click', prev);
+  fsBtn.addEventListener('click', goFullscreen);
+
+  window.addEventListener('keydown', (e)=>{
+    if(e.key === 'ArrowRight'){ next(); }
+    else if(e.key === 'ArrowLeft'){ prev(); }
+    else if(e.key === ' '){ e.preventDefault(); playToggle(); }
+    else if(e.key.toLowerCase() === 'f'){ goFullscreen(); }
+    else if(/^[1-9]$/.test(e.key)){ // 1..9 pular rápido
+      const jump = parseInt(e.key,10)-1;
+      render(jump);
+    }
+  });
+
+  // Render inicial
+  render(0);
+})();
+</script>
+</body>
+</html>
